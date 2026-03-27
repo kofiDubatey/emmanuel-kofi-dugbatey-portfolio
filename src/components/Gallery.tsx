@@ -49,6 +49,11 @@ const imageMeta: Record<string, GalleryMeta> = {
     description: 'A direct look into the development environment where healthcare software ideas become working systems.',
     position: 'left top',
   },
+  'classroom-presentation.jpg': {
+    title: 'Knowledge in Motion',
+    description: 'Presenting biomedical concepts with clarity, confidence, and a strong commitment to shared learning.',
+    position: 'center',
+  },
 };
 
 const imageOrder = [
@@ -59,6 +64,7 @@ const imageOrder = [
   'campus-steps.jpg',
   'microscope-research.jpg',
   'vs-interface.jpg',
+  'classroom-presentation.jpg',
 ];
 
 const images = imageOrder

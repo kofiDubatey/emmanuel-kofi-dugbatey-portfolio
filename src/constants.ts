@@ -32,6 +32,7 @@ import virtualInnovationHub from './assets/projects/virtual-innovation-hub.jpg';
 export const NAV_LINKS = [
   { name: 'About', href: '#about' },
   { name: 'Milestones', href: '#gallery' },
+  { name: 'Certificates', href: '#certificates' },
   { name: 'Skills', href: '#skills' },
   { name: 'Projects', href: '#projects' },
   { name: 'Experience', href: '#experience' },

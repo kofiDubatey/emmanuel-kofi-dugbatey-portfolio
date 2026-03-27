@@ -8,6 +8,7 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
 import Gallery from './components/Gallery';
+import Certificates from './components/Certificates';
 import Skills from './components/Skills';
 import Projects from './components/Projects';
 import Experience from './components/Experience';
@@ -36,6 +37,7 @@ export default function App() {
           <Hero />
           <About />
           <Gallery />
+          <Certificates />
           <Skills />
           <Projects />
           <Experience />
